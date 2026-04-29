@@ -16,4 +16,3 @@ const { locale, availableLocales } = useI18n();
 <style scoped>
 
 </style>
-
